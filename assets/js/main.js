@@ -3,13 +3,12 @@
    ========================================================= */
 
 /* ---------- AdSense configuration ----------
-   1. Replace the publisher ID below with your own (from AdSense → Account).
-   2. Replace the same placeholder in every page's <head> (search the
-      project for "ca-pub-XXXXXXXXXXXXXXXX") and in /ads.txt.
-   3. Optionally create ad units in AdSense and put their slot IDs below.
+   Publisher ID ca-pub-6864162159215022 is also set in every page's <head>
+   and in /ads.txt — keep all three in sync if it ever changes.
+   Optionally create ad units in AdSense and put their slot IDs below.
       If you only use Auto ads, you can leave the slot IDs as they are. */
 const DE_CONFIG = {
-  adsenseClient: 'ca-pub-XXXXXXXXXXXXXXXX',
+  adsenseClient: 'ca-pub-6864162159215022',
   adSlots: {
     leaderboard: '0000000000',
     inarticle: '0000000000',

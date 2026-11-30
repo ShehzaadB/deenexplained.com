@@ -30,8 +30,8 @@ robots.txt, sitemap.xml, ads.txt, CNAME, .nojekyll
 Preview locally: `python3 -m http.server` then open http://localhost:8000.
 
 ## Google AdSense setup
-1. Find and replace `ca-pub-XXXXXXXXXXXXXXXX` with your publisher ID in **every `.html` file and `assets/js/main.js`**.
-2. In `ads.txt`, replace `pub-XXXXXXXXXXXXXXXX` (no `ca-`).
+1. Find and replace `ca-pub-6864162159215022` with your publisher ID in **every `.html` file and `assets/js/main.js`**.
+2. In `ads.txt`, replace `pub-6864162159215022` (no `ca-`).
 3. Optional: create display ad units in AdSense and paste their slot IDs into `DE_CONFIG.adSlots` in `main.js`.
    Leave them as `0000000000` to use **Auto ads** only (reserved ad boxes then hide themselves).
 4. In AdSense → *Privacy & messaging*, turn on Google's certified consent message (CMP) for EEA/UK/Switzerland visitors.
