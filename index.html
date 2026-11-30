@@ -1,1 +1,445 @@
-Test
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeenExplained — Islam Explained Clearly, Simply &amp; Authentically</title>
+<meta name="description" content="Learn about Islam with clear, beginner-friendly guides on the Five Pillars, faith, prayer, wudu, Ramadan, the Qur’an and the life of the Prophet Muhammad ﷺ. Plus daily prayer times.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://deenexplained.com/">
+<meta name="theme-color" content="#0b6b4f">
+<meta name="author" content="DeenExplained">
+<meta property="og:site_name" content="DeenExplained">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DeenExplained — Islam Explained Clearly, Simply &amp; Authentically">
+<meta property="og:description" content="Learn about Islam with clear, beginner-friendly guides on the Five Pillars, faith, prayer, wudu, Ramadan, the Qur’an and the life of the Prophet Muhammad ﷺ. Plus daily prayer times.">
+<meta property="og:url" content="https://deenexplained.com/">
+<meta name="twitter:card" content="summary">
+<!-- Google AdSense: site verification + script. Replace ca-pub-XXXXXXXXXXXXXXXX with your publisher ID. -->
+<meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('de-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script defer src="assets/js/main.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.14.1/dist/cdn.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "DeenExplained", "url": "https://deenexplained.com/", "potentialAction": {"@type": "SearchAction", "target": "https://deenexplained.com/articles.html?q={search_term_string}", "query-input": "required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "DeenExplained", "url": "https://deenexplained.com/", "logo": "https://deenexplained.com/assets/img/favicon.svg"}</script>
+</head>
+<body class="min-h-screen font-sans antialiased flex flex-col" x-data="{ menu: false }" :class="menu && 'overflow-hidden'">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] btn btn-primary">Skip to content</a>
+<header class="site-header sticky top-0 z-50 border-b">
+  <div class="container flex h-16 items-center justify-between gap-4">
+    <a href="index.html" class="flex items-center gap-2.5" aria-label="DeenExplained home"><span class="star8 !w-9 !h-9" aria-hidden="true"><i class="fa-solid fa-moon text-[13px]"></i></span>
+<span class="font-display text-[1.35rem] tracking-tight leading-none">Deen<span class="text-gold">Explained</span></span></a>
+    <nav class="hidden md:flex items-center gap-1" aria-label="Main"><a class="nav-link" href="index.html" aria-current="page">Home</a>
+<a class="nav-link" href="articles.html">Articles</a>
+<a class="nav-link" href="index.html#prayer-times">Prayer Times</a>
+<a class="nav-link" href="about.html">About</a>
+<a class="nav-link" href="contact.html">Contact</a></nav>
+    <div class="flex items-center gap-1">
+      <a href="articles.html" class="btn btn-ghost btn-icon" aria-label="Search articles"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <button type="button" class="btn btn-ghost btn-icon" onclick="toggleTheme()" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon dark:hidden"></i><i class="fa-solid fa-sun hidden dark:inline"></i>
+      </button>
+      <a href="articles.html" class="btn btn-primary hidden lg:inline-flex ml-1">Start learning <i class="fa-solid fa-arrow-right text-xs"></i></a>
+      <button type="button" class="btn btn-ghost btn-icon md:hidden" @click="menu = true" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<div x-cloak x-show="menu" class="fixed inset-0 z-[70] md:hidden" @keydown.escape.window="menu = false">
+  <div class="sheet-overlay absolute inset-0" x-show="menu" x-transition.opacity @click="menu = false"></div>
+  <div class="sheet-panel absolute right-0 top-0 h-full w-[85%] max-w-sm p-6 flex flex-col" x-show="menu"
+       x-transition:enter="transition ease-out duration-200" x-transition:enter-start="translate-x-full" x-transition:enter-end="translate-x-0"
+       x-transition:leave="transition ease-in duration-150" x-transition:leave-start="translate-x-0" x-transition:leave-end="translate-x-full">
+    <div class="flex items-center justify-between mb-8">
+      <span class="flex items-center gap-2.5"><span class="star8 !w-9 !h-9" aria-hidden="true"><i class="fa-solid fa-moon text-[13px]"></i></span>
+<span class="font-display text-[1.35rem] tracking-tight leading-none">Deen<span class="text-gold">Explained</span></span></span>
+      <button type="button" class="btn btn-ghost btn-icon" @click="menu = false" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="flex flex-col gap-1" aria-label="Mobile"><a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent text-primary" href="index.html">Home<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="articles.html">Articles<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="index.html#prayer-times">Prayer Times<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="about.html">About<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="contact.html">Contact<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a></nav>
+    <div class="mt-auto pt-6 border-t">
+      <p class="arabic text-center text-2xl text-primary">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+      <p class="text-center text-xs text-muted-foreground mt-1">In the name of Allah, the Most Gracious, the Most Merciful</p>
+    </div>
+  </div>
+</div>
+<main id="main" class="flex-1">
+<!-- ============ HERO ============ -->
+<section class="relative overflow-hidden bg-pattern bg-pattern-fade">
+  <div class="pointer-events-none absolute -top-40 -right-40 h-[32rem] w-[32rem] rounded-full bg-primary/10 blur-3xl"></div>
+  <div class="pointer-events-none absolute -bottom-40 -left-40 h-[28rem] w-[28rem] rounded-full bg-gold/10 blur-3xl"></div>
+  <div class="container relative grid items-center gap-14 py-16 md:py-24 lg:grid-cols-[1.1fr_1fr]">
+    <div data-aos="fade-up">
+      <span class="badge badge-gold"><i class="fa-solid fa-star-and-crescent"></i> Assalamu ‘alaikum — welcome</span>
+      <p class="arabic mt-6 text-3xl md:text-4xl text-primary text-left" dir="rtl" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+      <h1 class="mt-4 font-display text-5xl md:text-6xl leading-[1.05] tracking-tight text-balance">
+        Islam, explained with <span class="text-primary">clarity</span> &amp; <span class="relative whitespace-nowrap text-gold">care<svg class="absolute -bottom-2 left-0 w-full" viewBox="0 0 120 12" fill="none" aria-hidden="true"><path d="M2 9c30-6 86-6 116 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>.
+      </h1>
+      <p class="mt-6 max-w-xl text-lg text-muted-foreground leading-relaxed">
+        Thoughtful, beginner-friendly guides to the beliefs, worship and way of life of Islam — rooted in the Qur’an and Sunnah, written in plain language.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="articles.html" class="btn btn-primary btn-lg"><i class="fa-solid fa-book-open"></i> Explore articles</a>
+        <a href="#prayer-times" class="btn btn-outline btn-lg"><i class="fa-regular fa-clock"></i> Prayer times</a>
+      </div>
+      <dl class="mt-10 grid max-w-md grid-cols-3 gap-6">
+        <div><dt class="text-xs text-muted-foreground">In-depth guides</dt><dd class="font-display text-3xl">7+</dd></div>
+        <div><dt class="text-xs text-muted-foreground">Core topics</dt><dd class="font-display text-3xl">4</dd></div>
+        <div><dt class="text-xs text-muted-foreground">Always</dt><dd class="font-display text-3xl">Free</dd></div>
+      </dl>
+    </div>
+
+    <!-- Daily reminder in a mihrab arch -->
+    <div x-data="daily" class="relative mx-auto w-full max-w-md" data-aos="fade-up" data-aos-delay="150">
+      <div class="absolute inset-0 arch translate-x-3 translate-y-3 border-2 border-gold/40"></div>
+      <div class="relative arch card overflow-hidden">
+        <div class="bg-primary text-primary-foreground px-8 pt-16 pb-8 text-center bg-pattern">
+          <i class="fa-solid fa-moon text-gold text-2xl"></i>
+          <p class="mt-3 text-xs uppercase tracking-[0.2em] opacity-80">Today</p>
+          <p class="font-display text-2xl mt-1" x-text="hijri">&nbsp;</p>
+          <p class="text-sm opacity-80" x-text="gregorian">&nbsp;</p>
+        </div>
+        <div class="p-7">
+          <p class="text-xs font-semibold uppercase tracking-wider text-gold"><i class="fa-solid fa-book-quran mr-1.5"></i>Verse of the day</p>
+          <p class="arabic mt-3 text-2xl text-right" lang="ar" x-text="verse.ar"></p>
+          <p class="mt-2 text-foreground/80 italic" x-text="'“' + verse.en + '”'"></p>
+          <p class="mt-1 text-xs font-medium text-muted-foreground" x-text="verse.ref"></p>
+          <div class="separator my-5"></div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-gold"><i class="fa-solid fa-scroll mr-1.5"></i>Hadith of the day</p>
+          <p class="mt-2 text-sm text-foreground/80 italic leading-relaxed" x-text="'“' + hadith.en + '”'"></p>
+          <p class="mt-1 text-xs font-medium text-muted-foreground" x-text="hadith.ref"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="ad-slot ad-leaderboard not-prose " data-ad-type="leaderboard" aria-label="Advertisement"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>
+
+<!-- ============ TOPICS ============ -->
+<section class="container py-12 md:py-16">
+  <div class="mx-auto max-w-2xl text-center" data-aos="fade-up">
+    <p class="text-sm font-semibold text-gold uppercase tracking-wider">Browse by topic</p>
+    <h2 class="mt-2 font-display text-4xl tracking-tight">Where would you like to begin?</h2>
+    <p class="mt-4 text-muted-foreground">Whether you are new to Islam, reconnecting with your faith, or simply curious, start with a topic below.</p>
+  </div>
+  <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+    <a href="articles.html?category=foundations" class="card card-hover group p-6 text-center flex flex-col items-center" data-aos="fade-up">
+  <span class="star8 !w-16 !h-16 mb-4"><i class="fa-solid fa-mosque text-xl"></i></span>
+  <h3 class="font-semibold text-lg group-hover:text-primary transition-colors">Foundations</h3>
+  <p class="mt-2 text-sm text-muted-foreground leading-relaxed">The core pillars and beliefs every Muslim stands on.</p>
+  <span class="mt-4 badge badge-outline">2 articles</span>
+</a>
+<a href="articles.html?category=worship" class="card card-hover group p-6 text-center flex flex-col items-center" data-aos="fade-up">
+  <span class="star8 !w-16 !h-16 mb-4"><i class="fa-solid fa-person-praying text-xl"></i></span>
+  <h3 class="font-semibold text-lg group-hover:text-primary transition-colors">Worship</h3>
+  <p class="mt-2 text-sm text-muted-foreground leading-relaxed">Step-by-step guides to prayer, purification and fasting.</p>
+  <span class="mt-4 badge badge-outline">3 articles</span>
+</a>
+<a href="articles.html?category=quran" class="card card-hover group p-6 text-center flex flex-col items-center" data-aos="fade-up">
+  <span class="star8 !w-16 !h-16 mb-4"><i class="fa-solid fa-book-quran text-xl"></i></span>
+  <h3 class="font-semibold text-lg group-hover:text-primary transition-colors">The Qur’an</h3>
+  <p class="mt-2 text-sm text-muted-foreground leading-relaxed">What the Qur’an is, how it was revealed and how to read it.</p>
+  <span class="mt-4 badge badge-outline">1 article</span>
+</a>
+<a href="articles.html?category=seerah" class="card card-hover group p-6 text-center flex flex-col items-center" data-aos="fade-up">
+  <span class="star8 !w-16 !h-16 mb-4"><i class="fa-solid fa-kaaba text-xl"></i></span>
+  <h3 class="font-semibold text-lg group-hover:text-primary transition-colors">Seerah</h3>
+  <p class="mt-2 text-sm text-muted-foreground leading-relaxed">The life, character and legacy of the Prophet Muhammad ﷺ.</p>
+  <span class="mt-4 badge badge-outline">1 article</span>
+</a>
+  </div>
+</section>
+
+<!-- ============ FEATURED ============ -->
+<section class="bg-secondary/50 border-y">
+  <div class="container py-16 md:py-20">
+    <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between" data-aos="fade-up">
+      <div>
+        <p class="text-sm font-semibold text-gold uppercase tracking-wider">Start here</p>
+        <h2 class="mt-2 font-display text-4xl tracking-tight">Essential guides</h2>
+        <p class="mt-3 max-w-xl text-muted-foreground">Carefully written introductions to the most important parts of the deen.</p>
+      </div>
+      <a href="articles.html" class="btn btn-outline">View all articles <i class="fa-solid fa-arrow-right text-xs"></i></a>
+    </div>
+    <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <a href="articles/five-pillars-of-islam.html" class="card card-hover group flex flex-col overflow-hidden" data-article data-category="foundations" data-title="The Five Pillars of Islam, Explained" data-tags="pillars shahadah salah zakat zakah sawm fasting hajj basics beginner" >
+  <div class="relative h-36 bg-accent/60 bg-pattern flex items-end justify-center overflow-hidden">
+    <div class="arch-sm bg-card border border-b-0 w-24 h-28 grid place-items-center translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+      <i class="fa-solid fa-mosque text-3xl text-primary"></i>
+    </div>
+  </div>
+  <div class="flex flex-1 flex-col p-5">
+    <div class="flex items-center gap-2 text-xs">
+      <span class="badge badge-secondary">Foundations</span>
+      <span class="text-muted-foreground"><i class="fa-regular fa-clock mr-1"></i>7 min read</span>
+    </div>
+    <h3 class="mt-3 font-semibold text-lg leading-snug group-hover:text-primary transition-colors">The Five Pillars of Islam, Explained</h3>
+    <p class="mt-2 text-sm text-muted-foreground leading-relaxed flex-1">Shahadah, Salah, Zakah, Sawm and Hajj — what each pillar means, why it matters and how it shapes a Muslim’s life.</p>
+    <span class="mt-4 text-sm font-medium text-primary inline-flex items-center gap-1.5">Read article <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i></span>
+  </div>
+</a>
+<a href="articles/how-to-perform-wudu.html" class="card card-hover group flex flex-col overflow-hidden" data-article data-category="worship" data-title="How to Perform Wudu: A Step-by-Step Guide" data-tags="wudu ablution purification taharah prayer beginner guide" >
+  <div class="relative h-36 bg-accent/60 bg-pattern flex items-end justify-center overflow-hidden">
+    <div class="arch-sm bg-card border border-b-0 w-24 h-28 grid place-items-center translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+      <i class="fa-solid fa-hands-bubbles text-3xl text-primary"></i>
+    </div>
+  </div>
+  <div class="flex flex-1 flex-col p-5">
+    <div class="flex items-center gap-2 text-xs">
+      <span class="badge badge-secondary">Worship</span>
+      <span class="text-muted-foreground"><i class="fa-regular fa-clock mr-1"></i>6 min read</span>
+    </div>
+    <h3 class="mt-3 font-semibold text-lg leading-snug group-hover:text-primary transition-colors">How to Perform Wudu: A Step-by-Step Guide</h3>
+    <p class="mt-2 text-sm text-muted-foreground leading-relaxed flex-1">A clear, illustrated walkthrough of ablution — the purification Muslims perform before prayer — and what breaks it.</p>
+    <span class="mt-4 text-sm font-medium text-primary inline-flex items-center gap-1.5">Read article <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i></span>
+  </div>
+</a>
+<a href="articles/how-to-pray-salah.html" class="card card-hover group flex flex-col overflow-hidden" data-article data-category="worship" data-title="How to Pray Salah: A Beginner’s Guide" data-tags="salah prayer namaz rakah beginner guide fajr dhuhr asr maghrib isha" >
+  <div class="relative h-36 bg-accent/60 bg-pattern flex items-end justify-center overflow-hidden">
+    <div class="arch-sm bg-card border border-b-0 w-24 h-28 grid place-items-center translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+      <i class="fa-solid fa-person-praying text-3xl text-primary"></i>
+    </div>
+  </div>
+  <div class="flex flex-1 flex-col p-5">
+    <div class="flex items-center gap-2 text-xs">
+      <span class="badge badge-secondary">Worship</span>
+      <span class="text-muted-foreground"><i class="fa-regular fa-clock mr-1"></i>9 min read</span>
+    </div>
+    <h3 class="mt-3 font-semibold text-lg leading-snug group-hover:text-primary transition-colors">How to Pray Salah: A Beginner’s Guide</h3>
+    <p class="mt-2 text-sm text-muted-foreground leading-relaxed flex-1">The five daily prayers, their times and the movements of each rak‘ah — explained simply for new Muslims and learners.</p>
+    <span class="mt-4 text-sm font-medium text-primary inline-flex items-center gap-1.5">Read article <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i></span>
+  </div>
+</a>
+<a href="articles/six-articles-of-faith.html" class="card card-hover group flex flex-col overflow-hidden" data-article data-category="foundations" data-title="The Six Articles of Faith (Iman)" data-tags="iman faith aqeedah beliefs angels books messengers qadr akhirah" >
+  <div class="relative h-36 bg-accent/60 bg-pattern flex items-end justify-center overflow-hidden">
+    <div class="arch-sm bg-card border border-b-0 w-24 h-28 grid place-items-center translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+      <i class="fa-solid fa-star-and-crescent text-3xl text-primary"></i>
+    </div>
+  </div>
+  <div class="flex flex-1 flex-col p-5">
+    <div class="flex items-center gap-2 text-xs">
+      <span class="badge badge-secondary">Foundations</span>
+      <span class="text-muted-foreground"><i class="fa-regular fa-clock mr-1"></i>7 min read</span>
+    </div>
+    <h3 class="mt-3 font-semibold text-lg leading-snug group-hover:text-primary transition-colors">The Six Articles of Faith (Iman)</h3>
+    <p class="mt-2 text-sm text-muted-foreground leading-relaxed flex-1">Belief in Allah, His angels, books, messengers, the Last Day and divine decree — the inner foundations of Islam.</p>
+    <span class="mt-4 text-sm font-medium text-primary inline-flex items-center gap-1.5">Read article <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i></span>
+  </div>
+</a>
+<a href="articles/understanding-ramadan.html" class="card card-hover group flex flex-col overflow-hidden" data-article data-category="worship" data-title="Understanding Ramadan and Fasting" data-tags="ramadan fasting sawm suhoor iftar laylat al-qadr eid" >
+  <div class="relative h-36 bg-accent/60 bg-pattern flex items-end justify-center overflow-hidden">
+    <div class="arch-sm bg-card border border-b-0 w-24 h-28 grid place-items-center translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+      <i class="fa-solid fa-moon text-3xl text-primary"></i>
+    </div>
+  </div>
+  <div class="flex flex-1 flex-col p-5">
+    <div class="flex items-center gap-2 text-xs">
+      <span class="badge badge-secondary">Worship</span>
+      <span class="text-muted-foreground"><i class="fa-regular fa-clock mr-1"></i>7 min read</span>
+    </div>
+    <h3 class="mt-3 font-semibold text-lg leading-snug group-hover:text-primary transition-colors">Understanding Ramadan and Fasting</h3>
+    <p class="mt-2 text-sm text-muted-foreground leading-relaxed flex-1">Why Muslims fast, who is exempt, what breaks the fast, Laylat al-Qadr and how to make the most of the blessed month.</p>
+    <span class="mt-4 text-sm font-medium text-primary inline-flex items-center gap-1.5">Read article <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i></span>
+  </div>
+</a>
+<a href="articles/what-is-the-quran.html" class="card card-hover group flex flex-col overflow-hidden" data-article data-category="quran" data-title="What Is the Qur’an? An Introduction" data-tags="quran revelation surah ayah tafsir reading preservation" >
+  <div class="relative h-36 bg-accent/60 bg-pattern flex items-end justify-center overflow-hidden">
+    <div class="arch-sm bg-card border border-b-0 w-24 h-28 grid place-items-center translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+      <i class="fa-solid fa-book-quran text-3xl text-primary"></i>
+    </div>
+  </div>
+  <div class="flex flex-1 flex-col p-5">
+    <div class="flex items-center gap-2 text-xs">
+      <span class="badge badge-secondary">The Qur’an</span>
+      <span class="text-muted-foreground"><i class="fa-regular fa-clock mr-1"></i>7 min read</span>
+    </div>
+    <h3 class="mt-3 font-semibold text-lg leading-snug group-hover:text-primary transition-colors">What Is the Qur’an? An Introduction</h3>
+    <p class="mt-2 text-sm text-muted-foreground leading-relaxed flex-1">How the Qur’an was revealed and preserved, how it is structured, and practical tips for beginning your own reading.</p>
+    <span class="mt-4 text-sm font-medium text-primary inline-flex items-center gap-1.5">Read article <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i></span>
+  </div>
+</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRAYER TIMES ============ -->
+<section id="prayer-times" class="container py-16 md:py-20 scroll-mt-20" x-data="prayerTimes">
+  <div class="grid gap-10 lg:grid-cols-[1fr_1.3fr] items-start">
+    <div data-aos="fade-up">
+      <p class="text-sm font-semibold text-gold uppercase tracking-wider">Salah</p>
+      <h2 class="mt-2 font-display text-4xl tracking-tight">Today’s prayer times</h2>
+      <p class="mt-4 text-muted-foreground leading-relaxed">Find today’s five daily prayer times for your location. Times are calculated by the free <a class="underline underline-offset-4 hover:text-foreground" href="https://aladhan.com" target="_blank" rel="noopener">Aladhan</a> service using the ISNA method. Always check with your local masjid, as methods vary.</p>
+      <form class="mt-6 flex gap-2" @submit.prevent="search()">
+        <label for="city" class="sr-only">City</label>
+        <input id="city" x-model="city" class="input" placeholder="Enter a city, e.g. London" autocomplete="address-level2">
+        <button class="btn btn-primary" type="submit" :disabled="loading"><i class="fa-solid fa-magnifying-glass"></i><span class="hidden sm:inline">Search</span></button>
+      </form>
+      <button type="button" class="btn btn-ghost mt-2 -ml-3 text-primary" @click="useLocation()" :disabled="loading"><i class="fa-solid fa-location-crosshairs"></i> Use my location</button>
+      <p class="mt-3 text-sm text-red-600 dark:text-red-400" x-show="error" x-text="error" x-cloak></p>
+    </div>
+    <div class="card p-6 md:p-8 relative overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+      <div class="absolute right-0 top-0 h-full w-1/2 bg-pattern opacity-60 pointer-events-none"></div>
+      <div class="relative">
+        <div class="flex items-center justify-between gap-4">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-muted-foreground">Location</p>
+            <p class="font-semibold text-lg" x-text="place || 'Choose a location'">Choose a location</p>
+          </div>
+          <span class="badge badge-gold" x-show="next" x-cloak><i class="fa-solid fa-bell"></i> Next: <span x-text="next"></span></span>
+        </div>
+        <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-3">
+          <template x-for="n in names" :key="n">
+            <div class="rounded-lg border p-4 transition-colors" :class="next === n ? 'border-primary bg-primary text-primary-foreground' : 'bg-background/70'">
+              <div class="flex items-center gap-2 text-sm" :class="next === n ? 'opacity-90' : 'text-muted-foreground'"><i class="fa-solid" :class="icons[n]"></i><span x-text="n"></span></div>
+              <p class="mt-2 font-display text-2xl" x-text="times ? fmt(times[n]) : '--:--'">--:--</p>
+            </div>
+          </template>
+        </div>
+        <p class="mt-4 text-xs text-muted-foreground" x-show="loading" x-cloak><i class="fa-solid fa-circle-notch fa-spin mr-1"></i> Loading prayer times…</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIVE PILLARS STRIP ============ -->
+<section class="bg-primary text-primary-foreground bg-pattern">
+  <div class="container py-16 md:py-20">
+    <div class="text-center max-w-2xl mx-auto" data-aos="fade-up">
+      <p class="arabic text-3xl text-gold" lang="ar">أَرْكَانُ ٱلْإِسْلَامِ</p>
+      <h2 class="mt-2 font-display text-4xl tracking-tight">The Five Pillars of Islam</h2>
+      <p class="mt-4 opacity-80">“Islam is built upon five…” — Sahih al-Bukhari 8, Sahih Muslim 16</p>
+    </div>
+    <ol class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      <li class="rounded-lg border border-white/15 bg-white/5 p-6 text-center" data-aos="fade-up"><i class="fa-solid fa-hand-point-up text-2xl text-gold"></i><p class="arabic mt-3 text-2xl" lang="ar">الشَّهَادَة</p><p class="font-semibold">Shahadah</p><p class="mt-1 text-sm opacity-75">Declaration of faith</p></li>
+      <li class="rounded-lg border border-white/15 bg-white/5 p-6 text-center" data-aos="fade-up" data-aos-delay="75"><i class="fa-solid fa-person-praying text-2xl text-gold"></i><p class="arabic mt-3 text-2xl" lang="ar">الصَّلَاة</p><p class="font-semibold">Salah</p><p class="mt-1 text-sm opacity-75">Five daily prayers</p></li>
+      <li class="rounded-lg border border-white/15 bg-white/5 p-6 text-center" data-aos="fade-up" data-aos-delay="150"><i class="fa-solid fa-hand-holding-heart text-2xl text-gold"></i><p class="arabic mt-3 text-2xl" lang="ar">الزَّكَاة</p><p class="font-semibold">Zakah</p><p class="mt-1 text-sm opacity-75">Obligatory charity</p></li>
+      <li class="rounded-lg border border-white/15 bg-white/5 p-6 text-center" data-aos="fade-up" data-aos-delay="225"><i class="fa-solid fa-moon text-2xl text-gold"></i><p class="arabic mt-3 text-2xl" lang="ar">الصَّوْم</p><p class="font-semibold">Sawm</p><p class="mt-1 text-sm opacity-75">Fasting in Ramadan</p></li>
+      <li class="rounded-lg border border-white/15 bg-white/5 p-6 text-center" data-aos="fade-up" data-aos-delay="300"><i class="fa-solid fa-kaaba text-2xl text-gold"></i><p class="arabic mt-3 text-2xl" lang="ar">الحَجّ</p><p class="font-semibold">Hajj</p><p class="mt-1 text-sm opacity-75">Pilgrimage to Makkah</p></li>
+    </ol>
+    <div class="mt-10 text-center"><a href="articles/five-pillars-of-islam.html" class="btn btn-gold btn-lg">Learn about the pillars <i class="fa-solid fa-arrow-right text-xs"></i></a></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="container py-16 md:py-20">
+  <div class="grid gap-12 lg:grid-cols-[1fr_1.5fr]">
+    <div data-aos="fade-up">
+      <p class="text-sm font-semibold text-gold uppercase tracking-wider">FAQ</p>
+      <h2 class="mt-2 font-display text-4xl tracking-tight">Common questions</h2>
+      <p class="mt-4 text-muted-foreground">Short answers to questions we hear often. For anything else, <a class="text-primary underline underline-offset-4" href="contact.html">get in touch</a>.</p>
+    </div>
+    <div x-data="{ open: 0 }" data-aos="fade-up" data-aos-delay="100">
+      <div class="accordion-item">
+        <button type="button" class="accordion-trigger" @click="open = open === 1 ? 0 : 1" :aria-expanded="open === 1">What does “deen” mean?<i class="fa-solid fa-chevron-down chev text-xs"></i></button>
+        <div x-show="open === 1" x-collapse x-cloak><p class="pb-5 text-muted-foreground leading-relaxed">“Deen” (دين) is an Arabic word often translated as “religion”, but its meaning is broader: a complete way of life that includes belief, worship, character, and how we treat others. The Qur’an describes Islam as a deen that guides every part of life.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button type="button" class="accordion-trigger" @click="open = open === 2 ? 0 : 2" :aria-expanded="open === 2">What is Islam, in one sentence?<i class="fa-solid fa-chevron-down chev text-xs"></i></button>
+        <div x-show="open === 2" x-collapse x-cloak><p class="pb-5 text-muted-foreground leading-relaxed">Islam means submission to the One God (Allah) and peace through that submission; Muslims believe in one God and that Muhammad ﷺ is His final messenger, following the guidance of the Qur’an and the Prophet’s Sunnah.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button type="button" class="accordion-trigger" @click="open = open === 3 ? 0 : 3" :aria-expanded="open === 3">Is DeenExplained a fatwa website?<i class="fa-solid fa-chevron-down chev text-xs"></i></button>
+        <div x-show="open === 3" x-collapse x-cloak><p class="pb-5 text-muted-foreground leading-relaxed">No. Our articles are educational introductions based on the Qur’an, authentic hadith and mainstream scholarship. We do not issue religious rulings. For personal questions, please consult a qualified scholar or your local imam.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button type="button" class="accordion-trigger" @click="open = open === 4 ? 0 : 4" :aria-expanded="open === 4">What does ﷺ mean after the Prophet’s name?<i class="fa-solid fa-chevron-down chev text-xs"></i></button>
+        <div x-show="open === 4" x-collapse x-cloak><p class="pb-5 text-muted-foreground leading-relaxed">ﷺ is a ligature for “ṣallā Allāhu ‘alayhi wa sallam” — “may Allah send blessings and peace upon him.” Muslims say it out of love and respect whenever the Prophet Muhammad is mentioned.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button type="button" class="accordion-trigger" @click="open = open === 5 ? 0 : 5" :aria-expanded="open === 5">Is the content free?<i class="fa-solid fa-chevron-down chev text-xs"></i></button>
+        <div x-show="open === 5" x-collapse x-cloak><p class="pb-5 text-muted-foreground leading-relaxed">Yes — every article is free to read. The site is supported by unobtrusive advertising so that knowledge can stay accessible to everyone.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="ad-slot ad-leaderboard not-prose " data-ad-type="leaderboard" aria-label="Advertisement"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins></div></div>
+
+<!-- ============ CTA ============ -->
+<section class="container">
+  <div class="relative overflow-hidden rounded-2xl border bg-card px-8 py-14 text-center bg-pattern" data-aos="zoom-in">
+    <span class="star8 !w-14 !h-14"><i class="fa-solid fa-envelope-open-text"></i></span>
+    <h2 class="mt-5 font-display text-3xl md:text-4xl tracking-tight">Have a question about Islam?</h2>
+    <p class="mt-3 max-w-xl mx-auto text-muted-foreground">Send us a topic you’d like explained. We read every message and use your suggestions to plan new guides.</p>
+    <div class="mt-7 flex flex-wrap justify-center gap-3">
+      <a href="contact.html" class="btn btn-primary btn-lg">Suggest a topic</a>
+      <a href="about.html" class="btn btn-outline btn-lg">About DeenExplained</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="border-t bg-card/60 bg-pattern mt-16">
+  <div class="container py-14">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr]">
+      <div>
+        <a href="index.html" class="flex items-center gap-2.5" aria-label="DeenExplained home"><span class="star8 !w-9 !h-9" aria-hidden="true"><i class="fa-solid fa-moon text-[13px]"></i></span>
+<span class="font-display text-[1.35rem] tracking-tight leading-none">Deen<span class="text-gold">Explained</span></span></a>
+        <p class="mt-4 max-w-sm text-sm text-muted-foreground leading-relaxed">Clear, authentic and accessible explanations of Islam — its beliefs, worship and way of life — for curious minds and growing hearts.</p>
+        <p class="arabic mt-4 text-xl text-gold">رَبِّ زِدْنِي عِلْمًا</p>
+        <p class="text-xs text-muted-foreground">“My Lord, increase me in knowledge.” — Qur’an 20:114</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold">Learn</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground"><li><a class="hover:text-foreground" href="articles.html?category=foundations">Foundations</a></li>
+<li><a class="hover:text-foreground" href="articles.html?category=worship">Worship</a></li>
+<li><a class="hover:text-foreground" href="articles.html?category=quran">The Qur’an</a></li>
+<li><a class="hover:text-foreground" href="articles.html?category=seerah">Seerah</a></li></ul>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold">DeenExplained</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground">
+          <li><a class="hover:text-foreground" href="articles.html">All articles</a></li>
+          <li><a class="hover:text-foreground" href="index.html#prayer-times">Prayer times</a></li>
+          <li><a class="hover:text-foreground" href="about.html">About us</a></li>
+          <li><a class="hover:text-foreground" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold">Legal</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground">
+          <li><a class="hover:text-foreground" href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a class="hover:text-foreground" href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a class="hover:text-foreground" href="terms.html#disclaimer">Religious Disclaimer</a></li>
+          <li><a class="hover:text-foreground" href="privacy-policy.html#cookies">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ornament my-10"><i class="fa-solid fa-star-and-crescent text-xs"></i></div>
+    <div class="flex flex-col-reverse gap-4 md:flex-row md:items-center md:justify-between text-xs text-muted-foreground">
+      <p>&copy; <span data-year>2026</span> DeenExplained. All rights reserved.</p>
+      <p class="max-w-xl md:text-right">Content is for general educational purposes and is not a fatwa. For personal rulings, please consult a qualified scholar.</p>
+    </div>
+  </div>
+</footer>
+<div x-data="cookieNotice" x-cloak x-show="show" x-transition class="cookie-banner fixed bottom-4 inset-x-4 md:left-auto md:right-6 md:max-w-md z-[80] card p-5" role="dialog" aria-live="polite" aria-label="Cookie notice">
+  <div class="flex gap-4">
+    <i class="fa-solid fa-cookie-bite text-gold text-xl mt-0.5"></i>
+    <div>
+      <p class="text-sm font-semibold">We value your privacy</p>
+      <p class="mt-1 text-sm text-muted-foreground">We use cookies, including from Google, to serve and measure ads and improve your experience. See our <a class="underline underline-offset-4 hover:text-foreground" href="privacy-policy.html#cookies">Privacy Policy</a>.</p>
+      <div class="mt-4 flex gap-2">
+        <button type="button" class="btn btn-primary btn-sm" @click="accept()">Got it</button>
+        <a href="privacy-policy.html#your-choices" class="btn btn-outline btn-sm">Manage choices</a>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
