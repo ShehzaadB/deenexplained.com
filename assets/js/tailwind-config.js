@@ -18,6 +18,7 @@ tailwind.config = {
         gold: { DEFAULT: 'hsl(var(--gold) / <alpha-value>)', foreground: 'hsl(var(--gold-foreground) / <alpha-value>)' },
         card: { DEFAULT: 'hsl(var(--card) / <alpha-value>)', foreground: 'hsl(var(--card-foreground) / <alpha-value>)' },
       },
+      borderColor: { DEFAULT: 'hsl(var(--border))' },
       borderRadius: {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
