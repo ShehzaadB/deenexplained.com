@@ -42,8 +42,9 @@
   <div class="container flex h-16 items-center justify-between gap-4">
     <a href="../index.html" class="flex items-center gap-2.5" aria-label="DeenExplained home"><span class="star8 !w-9 !h-9" aria-hidden="true"><i class="fa-solid fa-moon text-[13px]"></i></span>
 <span class="font-display text-[1.35rem] tracking-tight leading-none">Deen<span class="text-gold">Explained</span></span></a>
-    <nav class="hidden md:flex items-center gap-1" aria-label="Main"><a class="nav-link" href="../index.html">Home</a>
+    <nav class="hidden lg:flex items-center gap-0.5" aria-label="Main"><a class="nav-link" href="../index.html">Home</a>
 <a class="nav-link" href="../articles.html" aria-current="page">Articles</a>
+<a class="nav-link" href="../quiz.html">Daily Quiz</a>
 <a class="nav-link" href="../index.html#prayer-times">Prayer Times</a>
 <a class="nav-link" href="../about.html">About</a>
 <a class="nav-link" href="../contact.html">Contact</a></nav>
@@ -52,12 +53,12 @@
       <button type="button" class="btn btn-ghost btn-icon" onclick="toggleTheme()" aria-label="Toggle dark mode">
         <i class="fa-solid fa-moon dark:hidden"></i><i class="fa-solid fa-sun hidden dark:inline"></i>
       </button>
-      <a href="../articles.html" class="btn btn-primary hidden lg:inline-flex ml-1">Start learning <i class="fa-solid fa-arrow-right text-xs"></i></a>
-      <button type="button" class="btn btn-ghost btn-icon md:hidden" @click="menu = true" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      <a href="../articles.html" class="btn btn-primary hidden xl:inline-flex ml-1">Start learning <i class="fa-solid fa-arrow-right text-xs"></i></a>
+      <button type="button" class="btn btn-ghost btn-icon lg:hidden" @click="menu = true" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
     </div>
   </div>
 </header>
-<div x-cloak x-show="menu" class="fixed inset-0 z-[70] md:hidden" @keydown.escape.window="menu = false">
+<div x-cloak x-show="menu" class="fixed inset-0 z-[70] lg:hidden" @keydown.escape.window="menu = false">
   <div class="sheet-overlay absolute inset-0" x-show="menu" x-transition.opacity @click="menu = false"></div>
   <div class="sheet-panel absolute right-0 top-0 h-full w-[85%] max-w-sm p-6 flex flex-col" x-show="menu"
        x-transition:enter="transition ease-out duration-200" x-transition:enter-start="translate-x-full" x-transition:enter-end="translate-x-0"
@@ -69,6 +70,7 @@
     </div>
     <nav class="flex flex-col gap-1" aria-label="Mobile"><a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../index.html">Home<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
 <a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent text-primary" href="../articles.html">Articles<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../quiz.html">Daily Quiz<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
 <a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../index.html#prayer-times">Prayer Times<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
 <a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../about.html">About<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
 <a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../contact.html">Contact<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a></nav>
@@ -269,6 +271,7 @@
         <h3 class="text-sm font-semibold">DeenExplained</h3>
         <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground">
           <li><a class="hover:text-foreground" href="../articles.html">All articles</a></li>
+          <li><a class="hover:text-foreground" href="../quiz.html">Daily quiz</a></li>
           <li><a class="hover:text-foreground" href="../index.html#prayer-times">Prayer times</a></li>
           <li><a class="hover:text-foreground" href="../about.html">About us</a></li>
           <li><a class="hover:text-foreground" href="../contact.html">Contact</a></li>

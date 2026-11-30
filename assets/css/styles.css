@@ -254,6 +254,35 @@ body {
 .ad-slot.ad-inarticle.ad-placeholder .adsbygoogle { min-height: 230px; }
 .ad-slot.ad-sidebar.ad-placeholder .adsbygoogle { min-height: 580px; }
 
+/* ---------- Daily quiz ---------- */
+.quiz-option {
+  display: flex; width: 100%; align-items: center; gap: .9rem; text-align: left;
+  border: 1px solid hsl(var(--border)); border-radius: var(--radius);
+  background: hsl(var(--card)); padding: .9rem 1rem; font-weight: 500;
+  transition: border-color .15s, background-color .15s, transform .15s, opacity .15s;
+}
+.quiz-option .quiz-letter {
+  flex: none; display: grid; place-items: center; width: 2rem; height: 2rem;
+  border-radius: 999px; border: 1px solid hsl(var(--border));
+  font-size: .8rem; font-weight: 700; color: hsl(var(--muted-foreground));
+  transition: all .15s;
+}
+.quiz-option .quiz-mark { margin-left: auto; flex: none; }
+.quiz-option-idle { cursor: pointer; }
+.quiz-option-idle:hover { border-color: hsl(var(--primary) / .5); background: hsl(var(--accent) / .6); transform: translateX(2px); }
+.quiz-option-idle:hover .quiz-letter { border-color: hsl(var(--primary)); color: hsl(var(--primary)); }
+.quiz-option-correct { border-color: hsl(152 60% 38%); background: hsl(152 60% 38% / .1); cursor: default; }
+.quiz-option-correct .quiz-letter { background: hsl(152 60% 38%); border-color: hsl(152 60% 38%); color: #fff; }
+.quiz-option-wrong { border-color: hsl(0 70% 52%); background: hsl(0 70% 52% / .08); cursor: default; }
+.quiz-option-wrong .quiz-letter { background: hsl(0 70% 52%); border-color: hsl(0 70% 52%); color: #fff; }
+.quiz-option-dim { opacity: .55; cursor: default; }
+.quiz-dot { width: .6rem; height: .6rem; border-radius: 999px; background: hsl(var(--border)); transition: all .2s; }
+.quiz-dot.is-current { background: hsl(var(--gold)); transform: scale(1.35); }
+.quiz-dot.is-right { background: hsl(152 60% 38%); }
+.quiz-dot.is-wrong { background: hsl(0 70% 52%); }
+@keyframes quiz-pop { 0% { transform: scale(.96); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+.quiz-pop { animation: quiz-pop .25s ease-out; }
+
 /* Cookie banner */
 .cookie-banner { box-shadow: 0 20px 50px -12px rgb(0 0 0 / .3); }
 
