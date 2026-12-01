@@ -8,7 +8,7 @@ A static Islamic education website. Plain HTML, CSS and JS, with no Node and no 
 ```
 index.html              Home (hero, verse/hadith of the day, Hijri date, topics, prayer times, FAQ)
 articles.html           Library with live search + topic filter
-articles/*.html         7 in-depth guides
+articles/*.html         27 in-depth guides
 about.html, contact.html
 privacy-policy.html     AdSense-compliant privacy and cookie policy
 terms.html              Terms & conditions + religious disclaimer (#disclaimer)
