@@ -186,6 +186,7 @@ function initAds() {
     ins.setAttribute('data-ad-client', DE_CONFIG.adsenseClient);
     if (DE_CONFIG.adSlots[type] && !/^0+$/.test(DE_CONFIG.adSlots[type])) {
       ins.setAttribute('data-ad-slot', DE_CONFIG.adSlots[type]);
+      slot.classList.add('ad-on');
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
     } else {
       // No manual slot ID: hide the reserved box and let Auto ads place ads.

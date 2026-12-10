@@ -297,3 +297,6 @@ body {
   .site-header, footer, .ad-slot, .cookie-banner, .no-print { display: none !important; }
   body { background: #fff; color: #000; }
 }
+
+/* Reserved ad boxes stay hidden unless a manual ad unit is configured (Auto ads place their own). */
+.ad-slot:not(.ad-on):not(.ad-placeholder) { display: none; }
