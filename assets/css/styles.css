@@ -300,3 +300,27 @@ body {
 
 /* Reserved ad boxes stay hidden unless a manual ad unit is configured (Auto ads place their own). */
 .ad-slot:not(.ad-on):not(.ad-placeholder) { display: none; }
+
+/* ---------- Tools ---------- */
+.tasbih-btn {
+  position: relative; display: grid; place-items: center;
+  width: min(15rem, 70vw); aspect-ratio: 1; border-radius: 9999px;
+  background: hsl(var(--accent) / 0.6); color: hsl(var(--foreground));
+  border: 1px solid hsl(var(--border));
+  touch-action: manipulation; user-select: none; -webkit-user-select: none;
+  transition: transform .06s ease-out; cursor: pointer;
+}
+.tasbih-btn:active { transform: scale(0.97); }
+.tasbih-btn:focus-visible { outline: 3px solid hsl(var(--ring)); outline-offset: 4px; }
+.tracker-cell {
+  display: flex; align-items: center; justify-content: center; border-radius: .5rem;
+  border: 1px solid hsl(var(--border)); color: hsl(var(--muted-foreground));
+  touch-action: manipulation; transition: background-color .12s, color .12s;
+}
+.tracker-cell[data-state="0"] .fa-circle { opacity: .25; }
+.tracker-cell[data-state="1"] { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); border-color: transparent; }
+.tracker-cell[data-state="2"] { background: hsl(var(--gold) / 0.18); color: hsl(var(--gold)); border-color: hsl(var(--gold) / 0.5); }
+.memo-verse { line-height: 2.1; transition: background-color .12s; }
+.memo-verse:hover { background: hsl(var(--accent) / 0.6); }
+.memo-hidden { filter: blur(7px); user-select: none; -webkit-user-select: none; }
+@media (prefers-reduced-motion: reduce) { .tasbih-btn, .memo-verse, .tracker-cell { transition: none; } }

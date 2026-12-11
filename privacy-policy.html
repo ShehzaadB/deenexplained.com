@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
 <script src="assets/js/tailwind-config.js?v=70a3b621"></script>
-<link rel="stylesheet" href="assets/css/styles.css?v=484f7f34">
+<link rel="stylesheet" href="assets/css/styles.css?v=8fb09590">
 <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script defer src="assets/js/main.js?v=b411259f"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.14.1/dist/cdn.min.js"></script>
@@ -43,6 +43,7 @@
     <nav class="hidden lg:flex items-center gap-0.5" aria-label="Main"><a class="nav-link" href="index.html">Home</a>
 <a class="nav-link" href="articles.html">Articles</a>
 <a class="nav-link" href="quiz.html">Daily Quiz</a>
+<a class="nav-link" href="tools.html">Tools</a>
 <a class="nav-link" href="index.html#prayer-times">Prayer Times</a>
 <a class="nav-link" href="about.html">About</a>
 <a class="nav-link" href="contact.html">Contact</a></nav>
@@ -69,6 +70,7 @@
     <nav class="flex flex-col gap-1" aria-label="Mobile"><a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="index.html">Home<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
 <a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="articles.html">Articles<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
 <a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="quiz.html">Daily Quiz<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="tools.html">Tools<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
 <a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="index.html#prayer-times">Prayer Times<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
 <a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="about.html">About<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
 <a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="contact.html">Contact<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a></nav>
@@ -83,7 +85,7 @@
   <div class="container py-14 md:py-16 text-center max-w-3xl">
     <span class="badge badge-gold"><i class="fa-solid fa-shield-halved"></i> Legal</span>
     <h1 class="mt-5 font-display text-5xl tracking-tight">Privacy Policy</h1>
-    <p class="mt-4 text-muted-foreground">Last updated: <time datetime="2026-11-29">29 November 2026</time></p>
+    <p class="mt-4 text-muted-foreground">Last updated: <time datetime="2026-12-10">10 December 2026</time></p>
   </div>
 </section>
 
@@ -103,8 +105,9 @@
     <h2 id="information">2. Information we collect</h2>
     <p><strong>Information you provide.</strong> The Site has no user accounts. If you email us, including through our contact form, which opens your own email application, we receive your name, email address and whatever you choose to include in your message. We use this only to reply to you and to improve our content.</p>
     <p><strong>Information collected automatically.</strong> When you visit the Site, our hosting provider and third-party services may automatically receive standard technical information such as your IP address, browser type, device type, referring page, pages visited and the date and time of your visit. This information is used to deliver, secure and improve the Site and, through our advertising partners, to serve and measure ads.</p>
-    <p><strong>Information stored on your device.</strong> We use your browser’s local storage to remember your light/dark theme preference and whether you have dismissed our cookie notice. This information stays on your device and is not sent to us.</p>
-    <p><strong>Location (optional).</strong> If you use “Use my location” in our prayer-times tool, your browser asks for your permission. If you agree, your approximate coordinates are sent directly from your browser to the Aladhan API (see <a href="#third-parties">Third-party services</a>) to calculate prayer times. We do not store or receive your location. You can also search by city instead.</p>
+    <p><strong>Information stored on your device.</strong> We use your browser’s local storage to remember: your light/dark theme preference; whether you have dismissed our cookie notice; your daily quiz answers and streak; and, if you use our <a href="tools.html">tools</a>, your tasbih count for the day, your prayer-tracker record, and your surah memorisation progress and text size. This information stays on your device and is never sent to us. You can delete it at any time by clearing your browser’s site data, and the prayer tracker also has its own “Clear my record” button. The zakah calculator does not store anything you type.</p>
+    <p><strong>Location (optional).</strong> If you use “Use my location” in our prayer-times tool, your browser asks for your permission. If you agree, your approximate coordinates are sent directly from your browser to the Aladhan API (see <a href="#third-parties">Third-party services</a>) to calculate prayer times. If you use “Use my location” in our Qibla Finder, your coordinates are used only inside your browser to calculate the direction and distance to the Ka‘bah, and are not sent anywhere. We never store or receive your location. You can also search by city instead, in which case the city name you type is sent to the Aladhan API to find its coordinates.</p>
+    <p><strong>Compass (optional).</strong> If you tap “Use my phone’s compass” in the Qibla Finder, your browser may ask for permission to use your device’s motion and orientation sensors. The readings are used only inside your browser to turn the compass, and are not stored or sent anywhere.</p>
 
     <h2 id="cookies">3. Cookies</h2>
     <p>Cookies are small text files stored on your device by websites you visit. DeenExplained does not set its own tracking cookies. However, third parties, in particular <strong>Google</strong>, may place and read cookies or use similar technologies (such as web beacons and device identifiers) on your browser when you visit the Site, in order to:</p>
@@ -132,7 +135,7 @@
       <li><strong>GitHub Pages</strong> (hosting): <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.</li>
       <li><strong>Google AdSense</strong> (advertising) and <strong>Google Fonts</strong> (typography): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
       <li><strong>cdnjs (Cloudflare)</strong>, <strong>jsDelivr</strong> and <strong>unpkg</strong> (open-source code libraries such as Tailwind CSS, Font Awesome, Alpine.js and AOS).</li>
-      <li><strong>Aladhan API</strong> (prayer-time calculations, only when you use the prayer-times tool): <a href="https://aladhan.com" target="_blank" rel="noopener">aladhan.com</a>.</li>
+      <li><strong>Aladhan API</strong> (prayer-time calculations, and finding a city’s location when you search in the prayer-times tool or the Qibla Finder): <a href="https://aladhan.com" target="_blank" rel="noopener">aladhan.com</a>.</li>
     </ul>
     <p>Our articles may also link to external websites. We are not responsible for the privacy practices of other sites, and we encourage you to read their policies.</p>
 
@@ -185,6 +188,7 @@
         <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground">
           <li><a class="hover:text-foreground" href="articles.html">All articles</a></li>
           <li><a class="hover:text-foreground" href="quiz.html">Daily quiz</a></li>
+          <li><a class="hover:text-foreground" href="tools.html">Free tools</a></li>
           <li><a class="hover:text-foreground" href="index.html#prayer-times">Prayer times</a></li>
           <li><a class="hover:text-foreground" href="about.html">About us</a></li>
           <li><a class="hover:text-foreground" href="contact.html">Contact</a></li>

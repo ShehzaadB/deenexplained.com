@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qibla Finder: Direction to the Ka‘bah From Anywhere | DeenExplained</title>
+<meta name="description" content="Find the qibla direction from your city or current location, with a live compass on your phone and the exact bearing and distance to the Ka‘bah in Makkah.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://deenexplained.com/tools/qibla-finder.html">
+<meta name="theme-color" content="#0b6b4f">
+<meta name="author" content="DeenExplained">
+<meta property="og:site_name" content="DeenExplained">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Qibla Finder: Direction to the Ka‘bah From Anywhere | DeenExplained">
+<meta property="og:description" content="Find the qibla direction from your city or current location, with a live compass on your phone and the exact bearing and distance to the Ka‘bah in Makkah.">
+<meta property="og:url" content="https://deenexplained.com/tools/qibla-finder.html">
+<meta name="twitter:card" content="summary">
+<!-- Google AdSense: site verification + script -->
+<meta name="google-adsense-account" content="ca-pub-6864162159215022">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6864162159215022" crossorigin="anonymous"></script>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('de-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+<script src="../assets/js/tailwind-config.js?v=70a3b621"></script>
+<link rel="stylesheet" href="../assets/css/styles.css?v=8fb09590">
+<script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script defer src="../assets/js/main.js?v=b411259f"></script>
+<script defer src="../assets/js/tools/qibla.js?v=b75d14fd"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.14.1/dist/cdn.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Qibla Finder", "url": "https://deenexplained.com/tools/qibla-finder.html", "description": "Find the qibla direction from your city or current location, with a live compass on your phone and the exact bearing and distance to the Ka‘bah in Makkah.", "applicationCategory": "ReferenceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "DeenExplained"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://deenexplained.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://deenexplained.com/tools.html"}, {"@type": "ListItem", "position": 3, "name": "Qibla Finder", "item": "https://deenexplained.com/tools/qibla-finder.html"}]}</script>
+</head>
+<body class="min-h-screen font-sans antialiased flex flex-col" x-data="{ menu: false }" :class="menu && 'overflow-hidden'">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] btn btn-primary">Skip to content</a>
+<header class="site-header sticky top-0 z-50 border-b">
+  <div class="container flex h-16 items-center justify-between gap-4">
+    <a href="../index.html" class="flex items-center gap-2.5" aria-label="DeenExplained home"><span class="star8 !w-9 !h-9" aria-hidden="true"><i class="fa-solid fa-moon text-[13px]"></i></span>
+<span class="font-display text-[1.35rem] tracking-tight leading-none">Deen<span class="text-gold">Explained</span></span></a>
+    <nav class="hidden lg:flex items-center gap-0.5" aria-label="Main"><a class="nav-link" href="../index.html">Home</a>
+<a class="nav-link" href="../articles.html">Articles</a>
+<a class="nav-link" href="../quiz.html">Daily Quiz</a>
+<a class="nav-link" href="../index.html#prayer-times">Prayer Times</a>
+<a class="nav-link" href="../about.html">About</a>
+<a class="nav-link" href="../contact.html">Contact</a></nav>
+    <div class="flex items-center gap-1">
+      <a href="../articles.html" class="btn btn-ghost btn-icon" aria-label="Search articles"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <button type="button" class="btn btn-ghost btn-icon" onclick="toggleTheme()" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon dark:hidden"></i><i class="fa-solid fa-sun hidden dark:inline"></i>
+      </button>
+      <a href="../articles.html" class="btn btn-primary hidden xl:inline-flex ml-1">Start learning <i class="fa-solid fa-arrow-right text-xs"></i></a>
+      <button type="button" class="btn btn-ghost btn-icon lg:hidden" @click="menu = true" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<div x-cloak x-show="menu" class="fixed inset-0 z-[70] lg:hidden" @keydown.escape.window="menu = false">
+  <div class="sheet-overlay absolute inset-0" x-show="menu" x-transition.opacity @click="menu = false"></div>
+  <div class="sheet-panel absolute right-0 top-0 h-full w-[85%] max-w-sm p-6 flex flex-col" x-show="menu"
+       x-transition:enter="transition ease-out duration-200" x-transition:enter-start="translate-x-full" x-transition:enter-end="translate-x-0"
+       x-transition:leave="transition ease-in duration-150" x-transition:leave-start="translate-x-0" x-transition:leave-end="translate-x-full">
+    <div class="flex items-center justify-between mb-8">
+      <span class="flex items-center gap-2.5"><span class="star8 !w-9 !h-9" aria-hidden="true"><i class="fa-solid fa-moon text-[13px]"></i></span>
+<span class="font-display text-[1.35rem] tracking-tight leading-none">Deen<span class="text-gold">Explained</span></span></span>
+      <button type="button" class="btn btn-ghost btn-icon" @click="menu = false" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="flex flex-col gap-1" aria-label="Mobile"><a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../index.html">Home<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../articles.html">Articles<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../quiz.html">Daily Quiz<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../index.html#prayer-times">Prayer Times<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../about.html">About<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../contact.html">Contact<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a></nav>
+    <div class="mt-auto pt-6 border-t">
+      <p class="arabic text-center text-2xl text-primary">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+      <p class="text-center text-xs text-muted-foreground mt-1">In the name of Allah, the Most Gracious, the Most Merciful</p>
+    </div>
+  </div>
+</div>
+<main id="main" class="flex-1">
+<section class="bg-pattern bg-pattern-fade border-b">
+  <div class="container py-10 md:py-14 max-w-4xl text-center">
+    <nav aria-label="Breadcrumb" class="text-sm text-muted-foreground">
+      <ol class="flex flex-wrap items-center justify-center gap-2">
+        <li><a class="hover:text-foreground" href="../index.html">Home</a></li>
+        <li><i class="fa-solid fa-chevron-right text-[10px]"></i></li>
+        <li><a class="hover:text-foreground" href="../tools.html">Tools</a></li>
+        <li><i class="fa-solid fa-chevron-right text-[10px]"></i></li>
+        <li class="text-foreground" aria-current="page">Qibla Finder</li>
+      </ol>
+    </nav>
+    <span class="star8 !w-14 !h-14 mt-6"><i class="fa-solid fa-compass text-lg"></i></span>
+    <h1 class="mt-4 font-display text-4xl md:text-5xl leading-[1.1] tracking-tight text-balance">Qibla Finder</h1>
+    <p class="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto text-balance">Find the qibla direction from your city or current location, with a live compass on your phone and the exact bearing and distance to the Ka‘bah in Makkah.</p>
+  </div>
+</section>
+<section class="container py-10 max-w-4xl">
+
+<div x-data="qibla" class="card p-5 md:p-8">
+  <form class="flex flex-col sm:flex-row gap-2" @submit.prevent="search()">
+    <label for="qibla-city" class="sr-only">City</label>
+    <input id="qibla-city" x-model="city" class="input flex-1" placeholder="Enter a city, e.g. Toronto" autocomplete="address-level2">
+    <button type="submit" class="btn btn-primary" :disabled="loading"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+    <button type="button" class="btn btn-outline" @click="useLocation()" :disabled="loading"><i class="fa-solid fa-location-crosshairs"></i> Use my location</button>
+  </form>
+  <p x-show="loading" x-cloak class="mt-4 text-sm text-muted-foreground"><i class="fa-solid fa-spinner fa-spin mr-1"></i> Finding your location…</p>
+  <p x-show="error" x-cloak x-text="error" class="mt-4 text-sm text-red-700 dark:text-red-400" role="alert"></p>
+
+  <div class="mt-8 grid gap-8 md:grid-cols-[260px_1fr] items-center">
+    <div class="relative mx-auto h-60 w-60 select-none" aria-hidden="true">
+      <div x-ref="dial" class="absolute inset-0 rounded-full border-2 border-border bg-accent/40 will-change-transform">
+        <span class="absolute left-1/2 top-2 -translate-x-1/2 text-sm font-bold text-red-600">N</span>
+        <span class="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-semibold text-muted-foreground">E</span>
+        <span class="absolute left-1/2 bottom-2 -translate-x-1/2 text-xs font-semibold text-muted-foreground">S</span>
+        <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-semibold text-muted-foreground">W</span>
+        <span class="absolute inset-6 rounded-full border border-dashed border-border"></span>
+      </div>
+      <div x-ref="arrow" x-show="bearing !== null" x-cloak class="absolute inset-0 will-change-transform">
+        <div class="absolute left-1/2 top-7 -translate-x-1/2 flex flex-col items-center">
+          <span class="grid h-10 w-10 place-items-center rounded-full bg-primary text-primary-foreground shadow" :class="aligned && 'ring-4 ring-gold'"><i class="fa-solid fa-kaaba"></i></span>
+          <span class="h-[72px] w-1 rounded-full bg-primary"></span>
+        </div>
+      </div>
+      <span class="absolute left-1/2 top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-foreground"></span>
+    </div>
+
+    <div aria-live="polite">
+      <div x-show="bearing === null">
+        <p class="font-semibold">Where are you?</p>
+        <p class="mt-2 text-sm text-muted-foreground leading-relaxed">Search for your city or tap “Use my location”. The arrow will point towards the Ka‘bah, measured clockwise from true north.</p>
+      </div>
+      <div x-show="bearing !== null" x-cloak>
+        <p class="text-sm text-muted-foreground"><i class="fa-solid fa-location-dot mr-1 text-gold"></i><span x-text="place"></span> <span class="text-xs" x-text="'(' + coords + ')'"></span></p>
+        <p class="mt-2 font-display text-5xl tracking-tight" x-text="bearingText"></p>
+        <p class="text-sm text-muted-foreground">clockwise from true north (<span x-text="point"></span>)</p>
+        <p class="mt-3 text-sm">Distance to the Ka‘bah: <strong x-text="distanceText"></strong></p>
+        <div class="mt-5">
+          <button type="button" class="btn btn-gold" x-show="compassState === 'off'" @click="startCompass()"><i class="fa-solid fa-mobile-screen"></i> Use my phone’s compass</button>
+          <p x-show="compassState === 'waiting'" class="text-sm text-muted-foreground"><i class="fa-solid fa-spinner fa-spin mr-1"></i> Waiting for your compass…</p>
+          <p x-show="compassState === 'on' && !aligned" class="text-sm">Turn slowly until the Ka‘bah icon is at the top.</p>
+          <p x-show="compassState === 'on' && aligned" class="text-sm font-semibold text-primary"><i class="fa-solid fa-circle-check mr-1"></i> You are facing the qibla.</p>
+          <p x-show="compassState === 'unsupported'" class="text-sm text-muted-foreground">This device has no compass we can use. Turn the dial so that N points north, and the arrow shows the qibla.</p>
+          <p x-show="compassState === 'denied'" class="text-sm text-muted-foreground">Compass access was not allowed. You can still use the bearing above with any compass.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="mt-3 text-xs text-muted-foreground"><i class="fa-solid fa-lock mr-1"></i>Your location is used only in your browser to work out the direction. City searches go to the Aladhan service, as with our prayer times.</p>
+</div>
+</section>
+<div class="container max-w-3xl">
+  <nav class="card p-4 text-sm" aria-label="On this page"><span class="font-medium">On this page:</span> <a class="text-primary hover:underline" href="#what-is-the-qibla">What is the qibla?</a> · <a class="text-primary hover:underline" href="#how-it-works">How this tool works</a> · <a class="text-primary hover:underline" href="#using-the-compass">Getting an accurate reading</a> · <a class="text-primary hover:underline" href="#how-exact">How exact does the direction need to be?</a></nav>
+  <article class="prose prose-deen md:prose-lg max-w-none mt-8 prose-headings:font-display prose-headings:font-normal prose-headings:tracking-tight prose-h2:scroll-mt-24 prose-a:underline-offset-4 prose-li:my-1">
+
+<h2 id="what-is-the-qibla">What is the qibla?</h2>
+<p>The <strong>qibla</strong> is the direction Muslims face in prayer: towards the Ka‘bah in al-Masjid al-Haram, Makkah. Allah commanded it in the Qur’an:</p>
+<figure class="callout not-prose my-8"><blockquote class="text-[1.05rem] italic text-foreground/80">“So turn your face toward al-Masjid al-Haram. And wherever you are, turn your faces toward it.”</blockquote><cite><i class="fa-solid fa-book-quran mr-1.5"></i>Qur’an 2:144</cite></figure>
+<p>In the early years in Madinah, Muslims prayed towards Bayt al-Maqdis in Jerusalem for sixteen or seventeen months, until the qibla was changed to the Ka‘bah (Sahih al-Bukhari 40).</p>
+
+<h2 id="how-it-works">How this tool works</h2>
+<p>The tool takes your latitude and longitude, from your device or from the city you search, and calculates the <strong>great-circle bearing</strong> to the Ka‘bah (21.4225° N, 39.8262° E). A great circle is the shortest path between two points on a globe, so this is the direction you would face if you could see straight to Makkah over the curve of the Earth.</p>
+<p>That is why the qibla can look surprising on a flat map. From North America, for example, the shortest path to Makkah runs to the <em>north-east</em>, over the Atlantic, not to the south-east as a flat map suggests. Most Muslim organisations in North America use the great-circle direction, although some communities have historically used the south-east direction from flat maps. If your local mosque follows a different practice, ask its imam.</p>
+
+<h2 id="using-the-compass">Getting an accurate reading</h2>
+<ul>
+  <li><strong>Calibrate your phone’s compass</strong> by moving it in a figure-of-eight a few times.</li>
+  <li><strong>Hold the phone flat</strong>, away from metal objects, magnets, speakers and laptops, which can pull the compass off by many degrees.</li>
+  <li><strong>Check against a landmark.</strong> If you know which way north is from your home, compare it with the dial.</li>
+  <li><strong>Use the number.</strong> The bearing in degrees works with any ordinary compass, too.</li>
+</ul>
+
+<h2 id="how-exact">How exact does the direction need to be?</h2>
+<p>Scholars agree that a person who can see the Ka‘bah must face it exactly. For someone far away, the majority of scholars hold that facing its general direction, after a reasonable effort to find it, is enough. They cite the hadith “What is between the east and the west is a qibla” (Jami‘ at-Tirmidhi 342, graded sahih by al-Albani), which the Prophet ﷺ said to the people of Madinah, for whom Makkah lies to the south. Some scholars require a closer effort to find the exact direction where that is easily possible. If you prayed in a direction you honestly believed was correct and later found it was slightly off, scholars generally hold that the prayer is valid.</p>
+<p>When in doubt, follow the direction of your local mosque, which has usually been checked carefully. For daily prayer times, see <a href="../index.html#prayer-times">Today’s prayer times</a>, and for how to pray, read <a href="../articles/how-to-pray-salah.html">How to Pray Salah</a>.</p>
+
+  </article>
+  <div class="not-prose mt-10 rounded-lg border bg-card p-5 flex gap-4 text-sm">
+    <i class="fa-solid fa-scale-balanced text-gold mt-1"></i>
+    <p class="text-muted-foreground leading-relaxed"><strong class="text-foreground">A note on this tool:</strong> DeenExplained is run by one person, and this tool and its explanation were built with AI assistance. Hadith references were checked against the major hadith collections. It is a learning aid, not a fatwa. For rulings on your situation, please consult a qualified scholar or your local imam. Spotted a problem? <a class="text-primary underline underline-offset-4" href="../contact.html">Let us know</a>.</p>
+  </div>
+  <p class="mt-8 text-sm"><a class="text-primary hover:underline" href="../tools.html"><i class="fa-solid fa-arrow-left text-xs mr-1"></i> All tools</a></p>
+  <div class="ad-slot ad-leaderboard not-prose " data-ad-type="leaderboard" aria-label="Advertisement"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+</div>
+</main>
+<footer class="border-t bg-card/60 bg-pattern mt-16">
+  <div class="container py-14">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr]">
+      <div>
+        <a href="../index.html" class="flex items-center gap-2.5" aria-label="DeenExplained home"><span class="star8 !w-9 !h-9" aria-hidden="true"><i class="fa-solid fa-moon text-[13px]"></i></span>
+<span class="font-display text-[1.35rem] tracking-tight leading-none">Deen<span class="text-gold">Explained</span></span></a>
+        <p class="mt-4 max-w-sm text-sm text-muted-foreground leading-relaxed">Clear, authentic and accessible explanations of Islam — its beliefs, worship and way of life — for curious minds and growing hearts.</p>
+        <p class="arabic mt-4 text-xl text-gold">رَبِّ زِدْنِي عِلْمًا</p>
+        <p class="text-xs text-muted-foreground">“My Lord, increase me in knowledge.” — Qur’an 20:114</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold">Learn</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground"><li><a class="hover:text-foreground" href="../articles.html?category=foundations">Foundations</a></li>
+<li><a class="hover:text-foreground" href="../articles.html?category=worship">Worship</a></li>
+<li><a class="hover:text-foreground" href="../articles.html?category=quran">The Qur’an</a></li>
+<li><a class="hover:text-foreground" href="../articles.html?category=seerah">Seerah</a></li></ul>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold">DeenExplained</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground">
+          <li><a class="hover:text-foreground" href="../articles.html">All articles</a></li>
+          <li><a class="hover:text-foreground" href="../quiz.html">Daily quiz</a></li>
+          <li><a class="hover:text-foreground" href="../index.html#prayer-times">Prayer times</a></li>
+          <li><a class="hover:text-foreground" href="../about.html">About us</a></li>
+          <li><a class="hover:text-foreground" href="../contact.html">Contact</a></li>
+          <li><a class="hover:text-foreground" href="../updates.html">What’s new</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold">Legal</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground">
+          <li><a class="hover:text-foreground" href="../privacy-policy.html">Privacy Policy</a></li>
+          <li><a class="hover:text-foreground" href="../terms.html">Terms &amp; Conditions</a></li>
+          <li><a class="hover:text-foreground" href="../terms.html#disclaimer">Religious Disclaimer</a></li>
+          <li><a class="hover:text-foreground" href="../privacy-policy.html#cookies">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ornament my-10"><i class="fa-solid fa-star-and-crescent text-xs"></i></div>
+    <div class="flex flex-col-reverse gap-4 md:flex-row md:items-center md:justify-between text-xs text-muted-foreground">
+      <p>&copy; <span data-year>2026</span> DeenExplained. All rights reserved.</p>
+      <p class="max-w-xl md:text-right">Content is for general educational purposes and is not a fatwa. For personal rulings, please consult a qualified scholar.</p>
+    </div>
+  </div>
+</footer>
+<div x-data="cookieNotice" x-cloak x-show="show" x-transition class="cookie-banner fixed bottom-4 inset-x-4 md:left-auto md:right-6 md:max-w-md z-[80] card p-5" role="dialog" aria-live="polite" aria-label="Cookie notice">
+  <div class="flex gap-4">
+    <i class="fa-solid fa-cookie-bite text-gold text-xl mt-0.5"></i>
+    <div>
+      <p class="text-sm font-semibold">We value your privacy</p>
+      <p class="mt-1 text-sm text-muted-foreground">We use cookies, including from Google, to serve and measure ads and improve your experience. See our <a class="underline underline-offset-4 hover:text-foreground" href="../privacy-policy.html#cookies">Privacy Policy</a>.</p>
+      <div class="mt-4 flex gap-2">
+        <button type="button" class="btn btn-primary btn-sm" @click="accept()">Got it</button>
+        <a href="../privacy-policy.html#your-choices" class="btn btn-outline btn-sm">Manage choices</a>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

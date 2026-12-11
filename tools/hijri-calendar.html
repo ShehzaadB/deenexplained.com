@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hijri Calendar and Date Converter (Islamic Calendar) | DeenExplained</title>
+<meta name="description" content="Today’s Hijri date, a month-by-month Islamic calendar, upcoming dates such as Ramadan, Eid and the Day of Arafah, and a Gregorian–Hijri date converter.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://deenexplained.com/tools/hijri-calendar.html">
+<meta name="theme-color" content="#0b6b4f">
+<meta name="author" content="DeenExplained">
+<meta property="og:site_name" content="DeenExplained">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hijri Calendar and Date Converter (Islamic Calendar) | DeenExplained">
+<meta property="og:description" content="Today’s Hijri date, a month-by-month Islamic calendar, upcoming dates such as Ramadan, Eid and the Day of Arafah, and a Gregorian–Hijri date converter.">
+<meta property="og:url" content="https://deenexplained.com/tools/hijri-calendar.html">
+<meta name="twitter:card" content="summary">
+<!-- Google AdSense: site verification + script -->
+<meta name="google-adsense-account" content="ca-pub-6864162159215022">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6864162159215022" crossorigin="anonymous"></script>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('de-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+<script src="../assets/js/tailwind-config.js?v=70a3b621"></script>
+<link rel="stylesheet" href="../assets/css/styles.css?v=8fb09590">
+<script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script defer src="../assets/js/main.js?v=b411259f"></script>
+<script defer src="../assets/js/tools/hijri.js?v=54949d28"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.14.1/dist/cdn.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Hijri Calendar", "url": "https://deenexplained.com/tools/hijri-calendar.html", "description": "Today’s Hijri date, a month-by-month Islamic calendar, upcoming dates such as Ramadan, Eid and the Day of Arafah, and a Gregorian–Hijri date converter.", "applicationCategory": "ReferenceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "DeenExplained"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://deenexplained.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://deenexplained.com/tools.html"}, {"@type": "ListItem", "position": 3, "name": "Hijri Calendar", "item": "https://deenexplained.com/tools/hijri-calendar.html"}]}</script>
+</head>
+<body class="min-h-screen font-sans antialiased flex flex-col" x-data="{ menu: false }" :class="menu && 'overflow-hidden'">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] btn btn-primary">Skip to content</a>
+<header class="site-header sticky top-0 z-50 border-b">
+  <div class="container flex h-16 items-center justify-between gap-4">
+    <a href="../index.html" class="flex items-center gap-2.5" aria-label="DeenExplained home"><span class="star8 !w-9 !h-9" aria-hidden="true"><i class="fa-solid fa-moon text-[13px]"></i></span>
+<span class="font-display text-[1.35rem] tracking-tight leading-none">Deen<span class="text-gold">Explained</span></span></a>
+    <nav class="hidden lg:flex items-center gap-0.5" aria-label="Main"><a class="nav-link" href="../index.html">Home</a>
+<a class="nav-link" href="../articles.html">Articles</a>
+<a class="nav-link" href="../quiz.html">Daily Quiz</a>
+<a class="nav-link" href="../index.html#prayer-times">Prayer Times</a>
+<a class="nav-link" href="../about.html">About</a>
+<a class="nav-link" href="../contact.html">Contact</a></nav>
+    <div class="flex items-center gap-1">
+      <a href="../articles.html" class="btn btn-ghost btn-icon" aria-label="Search articles"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <button type="button" class="btn btn-ghost btn-icon" onclick="toggleTheme()" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon dark:hidden"></i><i class="fa-solid fa-sun hidden dark:inline"></i>
+      </button>
+      <a href="../articles.html" class="btn btn-primary hidden xl:inline-flex ml-1">Start learning <i class="fa-solid fa-arrow-right text-xs"></i></a>
+      <button type="button" class="btn btn-ghost btn-icon lg:hidden" @click="menu = true" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<div x-cloak x-show="menu" class="fixed inset-0 z-[70] lg:hidden" @keydown.escape.window="menu = false">
+  <div class="sheet-overlay absolute inset-0" x-show="menu" x-transition.opacity @click="menu = false"></div>
+  <div class="sheet-panel absolute right-0 top-0 h-full w-[85%] max-w-sm p-6 flex flex-col" x-show="menu"
+       x-transition:enter="transition ease-out duration-200" x-transition:enter-start="translate-x-full" x-transition:enter-end="translate-x-0"
+       x-transition:leave="transition ease-in duration-150" x-transition:leave-start="translate-x-0" x-transition:leave-end="translate-x-full">
+    <div class="flex items-center justify-between mb-8">
+      <span class="flex items-center gap-2.5"><span class="star8 !w-9 !h-9" aria-hidden="true"><i class="fa-solid fa-moon text-[13px]"></i></span>
+<span class="font-display text-[1.35rem] tracking-tight leading-none">Deen<span class="text-gold">Explained</span></span></span>
+      <button type="button" class="btn btn-ghost btn-icon" @click="menu = false" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="flex flex-col gap-1" aria-label="Mobile"><a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../index.html">Home<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../articles.html">Articles<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../quiz.html">Daily Quiz<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../index.html#prayer-times">Prayer Times<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../about.html">About<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a>
+<a class="flex items-center justify-between rounded-md px-3 py-3 text-base font-medium hover:bg-accent" href="../contact.html">Contact<i class="fa-solid fa-chevron-right text-xs text-muted-foreground"></i></a></nav>
+    <div class="mt-auto pt-6 border-t">
+      <p class="arabic text-center text-2xl text-primary">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+      <p class="text-center text-xs text-muted-foreground mt-1">In the name of Allah, the Most Gracious, the Most Merciful</p>
+    </div>
+  </div>
+</div>
+<main id="main" class="flex-1">
+<section class="bg-pattern bg-pattern-fade border-b">
+  <div class="container py-10 md:py-14 max-w-4xl text-center">
+    <nav aria-label="Breadcrumb" class="text-sm text-muted-foreground">
+      <ol class="flex flex-wrap items-center justify-center gap-2">
+        <li><a class="hover:text-foreground" href="../index.html">Home</a></li>
+        <li><i class="fa-solid fa-chevron-right text-[10px]"></i></li>
+        <li><a class="hover:text-foreground" href="../tools.html">Tools</a></li>
+        <li><i class="fa-solid fa-chevron-right text-[10px]"></i></li>
+        <li class="text-foreground" aria-current="page">Hijri Calendar</li>
+      </ol>
+    </nav>
+    <span class="star8 !w-14 !h-14 mt-6"><i class="fa-solid fa-calendar-days text-lg"></i></span>
+    <h1 class="mt-4 font-display text-4xl md:text-5xl leading-[1.1] tracking-tight text-balance">Hijri Calendar</h1>
+    <p class="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto text-balance">Today’s Hijri date, a month-by-month Islamic calendar, upcoming dates such as Ramadan, Eid and the Day of Arafah, and a Gregorian–Hijri date converter.</p>
+  </div>
+</section>
+<section class="container py-10 max-w-4xl">
+
+<div x-data="hijri" class="card p-5 md:p-8">
+  <template x-if="!supported"><p class="text-sm">Your browser does not support the Islamic calendar. Please try an up-to-date version of Chrome, Safari, Edge or Firefox.</p></template>
+  <div x-show="supported">
+    <div class="text-center">
+      <p class="text-sm text-muted-foreground">Today is</p>
+      <p class="mt-1 font-display text-4xl tracking-tight" x-text="todayText"></p>
+      <p class="text-sm text-muted-foreground" x-text="today ? gText(today.g) : ''"></p>
+    </div>
+
+    <div class="mt-8 flex items-center justify-between gap-2">
+      <button type="button" class="btn btn-outline btn-icon" @click="shift(-1)" aria-label="Previous month"><i class="fa-solid fa-chevron-left"></i></button>
+      <div class="text-center"><p class="font-semibold" x-text="viewTitle"></p><p class="text-xs text-muted-foreground" x-text="viewRange"></p></div>
+      <button type="button" class="btn btn-outline btn-icon" @click="shift(1)" aria-label="Next month"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+    <div class="mt-4 grid grid-cols-7 gap-1 text-center text-xs">
+      <template x-for="w in ['Sun','Mon','Tue','Wed','Thu','Fri','Sat']" :key="w"><div class="py-1 font-medium text-muted-foreground" x-text="w"></div></template>
+      <template x-for="(c, i) in cells" :key="i">
+        <div class="aspect-square rounded-md p-1 flex flex-col items-center justify-center" :class="c ? (c.today ? 'bg-primary text-primary-foreground' : (c.event ? 'bg-gold/20 border border-gold/40' : 'bg-accent/40')) : ''" :title="c && c.event ? c.event : ''">
+          <template x-if="c"><span class="text-sm font-semibold leading-none" x-text="c.d"></span></template>
+          <template x-if="c"><span class="mt-0.5 text-[10px] leading-none opacity-70" x-text="c.gd"></span></template>
+        </div>
+      </template>
+    </div>
+    <div class="mt-3 flex justify-center"><button type="button" class="btn btn-ghost btn-sm" @click="goToday()">Back to this month</button></div>
+    <p class="mt-1 text-center text-xs text-muted-foreground">Large numbers are Hijri days; small numbers are Gregorian days. Highlighted days are listed below.</p>
+
+    <p class="mt-8 font-semibold">Upcoming dates</p>
+    <ul class="mt-3 divide-y rounded-lg border">
+      <template x-for="e in events" :key="e.name + e.h">
+        <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 p-3 text-sm">
+          <span><span class="font-medium" x-text="e.name"></span><span class="block text-xs text-muted-foreground" x-text="e.h + ' AH'"></span></span>
+          <span class="text-right"><span x-text="gText(e.g, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })"></span><span class="block text-xs text-muted-foreground" x-text="e.days === 0 ? 'today' : 'in ' + e.days + ' day' + (e.days === 1 ? '' : 's')"></span></span>
+        </li>
+      </template>
+    </ul>
+    <p class="mt-2 text-xs text-muted-foreground">Expected dates from the Umm al-Qura calendar. Many communities start months by sighting the moon, so actual dates can differ by a day or two.</p>
+
+    <div class="mt-8 grid gap-4 md:grid-cols-2">
+      <div class="rounded-lg border p-4">
+        <p class="font-semibold text-sm">Gregorian → Hijri</p>
+        <label class="label mt-3 block" for="h-g">Date</label>
+        <input id="h-g" type="date" class="input mt-1.5" x-model="gInput" @input="convertG()" min="1900-01-01" max="2076-12-31">
+        <p class="mt-3 font-medium" x-text="gResult"></p>
+      </div>
+      <div class="rounded-lg border p-4">
+        <p class="font-semibold text-sm">Hijri → Gregorian</p>
+        <div class="mt-3 grid grid-cols-[1fr_2fr_1.2fr] gap-2">
+          <div><label class="label" for="h-d">Day</label><select id="h-d" class="input mt-1.5" x-model.number="hD" @change="convertH()"><template x-for="n in hDays" :key="n"><option :value="n" x-text="n" :selected="n === hD"></option></template></select></div>
+          <div><label class="label" for="h-m">Month</label><select id="h-m" class="input mt-1.5" x-model.number="hM" @change="convertH()"><template x-for="(m, i) in months" :key="i"><option :value="i + 1" x-text="m" :selected="i + 1 === hM"></option></template></select></div>
+          <div><label class="label" for="h-y">Year (AH)</label><input id="h-y" class="input mt-1.5" inputmode="numeric" x-model="hY" @input="convertH()"></div>
+        </div>
+        <p class="mt-3 font-medium" x-text="hResult"></p>
+      </div>
+    </div>
+  </div>
+  <p class="mt-3 text-xs text-muted-foreground"><i class="fa-solid fa-lock mr-1"></i>Everything is calculated in your browser using the Umm al-Qura calendar. Nothing is sent anywhere.</p>
+</div>
+</section>
+<div class="container max-w-3xl">
+  <nav class="card p-4 text-sm" aria-label="On this page"><span class="font-medium">On this page:</span> <a class="text-primary hover:underline" href="#the-hijri-calendar">The Hijri calendar</a> · <a class="text-primary hover:underline" href="#why-dates-differ">Why dates can differ by a day</a> · <a class="text-primary hover:underline" href="#days-begin-at-sunset">Islamic days begin at sunset</a> · <a class="text-primary hover:underline" href="#key-dates">Key dates in the year</a></nav>
+  <article class="prose prose-deen md:prose-lg max-w-none mt-8 prose-headings:font-display prose-headings:font-normal prose-headings:tracking-tight prose-h2:scroll-mt-24 prose-a:underline-offset-4 prose-li:my-1">
+
+<h2 id="the-hijri-calendar">The Hijri calendar</h2>
+<p>The Islamic calendar is <strong>lunar</strong>: each month begins with the new crescent moon and lasts 29 or 30 days, so a year is about 354 days. That is why Ramadan and the Eids move about eleven days earlier each solar year. The Qur’an says:</p>
+<figure class="callout not-prose my-8"><blockquote class="text-[1.05rem] italic text-foreground/80">“Indeed, the number of months with Allah is twelve months.”</blockquote><cite><i class="fa-solid fa-book-quran mr-1.5"></i>Qur’an 9:36</cite></figure>
+<p>Years are counted from the Hijrah, the Prophet’s migration from Makkah to Madinah in 622 CE. The companions chose this starting point, rather than his birth or the first revelation (Sahih al-Bukhari 3934). Dates are written “AH”, for <em>Anno Hegirae</em>. Read more in <a href="../articles/the-hijrah-migration-to-madinah.html">The Hijrah</a>.</p>
+
+<h2 id="why-dates-differ">Why dates can differ by a day</h2>
+<p>This calendar uses <strong>Umm al-Qura</strong>, the calculated calendar of Saudi Arabia. Many Muslims, however, begin Ramadan and the Eids by sighting the new moon, following the hadith: “Start fasting on seeing the crescent, and stop fasting on seeing the crescent; and if it is hidden from you, complete thirty days” (Sahih al-Bukhari 1909). Scholars differ on whether a sighting anywhere applies everywhere, whether only local sightings count, and whether calculations can be used. As a result, your community may start a month a day earlier or later than shown here. For religious dates, follow your local mosque or recognised moon-sighting authority.</p>
+
+<h2 id="days-begin-at-sunset">Islamic days begin at sunset</h2>
+<p>In Islamic reckoning, a new day begins at sunset, not midnight. So the night before a date belongs to that date. For example, the first night of Ramadan (when Tarawih begins) is the evening before the first fast. This converter shows the Hijri date for the daytime of the Gregorian date you choose.</p>
+
+<h2 id="key-dates">Key dates in the year</h2>
+<ul>
+  <li><strong>Ramadan</strong> (month 9): the month of fasting. See <a href="../articles/understanding-ramadan.html">Understanding Ramadan</a>.</li>
+  <li><strong>Eid al-Fitr</strong> (1 Shawwal) marks the end of Ramadan.</li>
+  <li><strong>The Day of ‘Arafah</strong> (9 Dhul-Hijjah), the heart of Hajj, and <strong>Eid al-Adha</strong> (10 Dhul-Hijjah). See <a href="../articles/hajj-and-umrah-guide.html">Hajj and Umrah</a>.</li>
+  <li><strong>1 Muharram</strong> begins the new Hijri year, and <strong>10 Muharram</strong> is the Day of ‘Ashura.</li>
+</ul>
+
+  </article>
+  <div class="not-prose mt-10 rounded-lg border bg-card p-5 flex gap-4 text-sm">
+    <i class="fa-solid fa-scale-balanced text-gold mt-1"></i>
+    <p class="text-muted-foreground leading-relaxed"><strong class="text-foreground">A note on this tool:</strong> DeenExplained is run by one person, and this tool and its explanation were built with AI assistance. Hadith references were checked against the major hadith collections. It is a learning aid, not a fatwa. For rulings on your situation, please consult a qualified scholar or your local imam. Spotted a problem? <a class="text-primary underline underline-offset-4" href="../contact.html">Let us know</a>.</p>
+  </div>
+  <p class="mt-8 text-sm"><a class="text-primary hover:underline" href="../tools.html"><i class="fa-solid fa-arrow-left text-xs mr-1"></i> All tools</a></p>
+  <div class="ad-slot ad-leaderboard not-prose " data-ad-type="leaderboard" aria-label="Advertisement"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+</div>
+</main>
+<footer class="border-t bg-card/60 bg-pattern mt-16">
+  <div class="container py-14">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr]">
+      <div>
+        <a href="../index.html" class="flex items-center gap-2.5" aria-label="DeenExplained home"><span class="star8 !w-9 !h-9" aria-hidden="true"><i class="fa-solid fa-moon text-[13px]"></i></span>
+<span class="font-display text-[1.35rem] tracking-tight leading-none">Deen<span class="text-gold">Explained</span></span></a>
+        <p class="mt-4 max-w-sm text-sm text-muted-foreground leading-relaxed">Clear, authentic and accessible explanations of Islam — its beliefs, worship and way of life — for curious minds and growing hearts.</p>
+        <p class="arabic mt-4 text-xl text-gold">رَبِّ زِدْنِي عِلْمًا</p>
+        <p class="text-xs text-muted-foreground">“My Lord, increase me in knowledge.” — Qur’an 20:114</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold">Learn</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground"><li><a class="hover:text-foreground" href="../articles.html?category=foundations">Foundations</a></li>
+<li><a class="hover:text-foreground" href="../articles.html?category=worship">Worship</a></li>
+<li><a class="hover:text-foreground" href="../articles.html?category=quran">The Qur’an</a></li>
+<li><a class="hover:text-foreground" href="../articles.html?category=seerah">Seerah</a></li></ul>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold">DeenExplained</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground">
+          <li><a class="hover:text-foreground" href="../articles.html">All articles</a></li>
+          <li><a class="hover:text-foreground" href="../quiz.html">Daily quiz</a></li>
+          <li><a class="hover:text-foreground" href="../index.html#prayer-times">Prayer times</a></li>
+          <li><a class="hover:text-foreground" href="../about.html">About us</a></li>
+          <li><a class="hover:text-foreground" href="../contact.html">Contact</a></li>
+          <li><a class="hover:text-foreground" href="../updates.html">What’s new</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold">Legal</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-muted-foreground">
+          <li><a class="hover:text-foreground" href="../privacy-policy.html">Privacy Policy</a></li>
+          <li><a class="hover:text-foreground" href="../terms.html">Terms &amp; Conditions</a></li>
+          <li><a class="hover:text-foreground" href="../terms.html#disclaimer">Religious Disclaimer</a></li>
+          <li><a class="hover:text-foreground" href="../privacy-policy.html#cookies">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ornament my-10"><i class="fa-solid fa-star-and-crescent text-xs"></i></div>
+    <div class="flex flex-col-reverse gap-4 md:flex-row md:items-center md:justify-between text-xs text-muted-foreground">
+      <p>&copy; <span data-year>2026</span> DeenExplained. All rights reserved.</p>
+      <p class="max-w-xl md:text-right">Content is for general educational purposes and is not a fatwa. For personal rulings, please consult a qualified scholar.</p>
+    </div>
+  </div>
+</footer>
+<div x-data="cookieNotice" x-cloak x-show="show" x-transition class="cookie-banner fixed bottom-4 inset-x-4 md:left-auto md:right-6 md:max-w-md z-[80] card p-5" role="dialog" aria-live="polite" aria-label="Cookie notice">
+  <div class="flex gap-4">
+    <i class="fa-solid fa-cookie-bite text-gold text-xl mt-0.5"></i>
+    <div>
+      <p class="text-sm font-semibold">We value your privacy</p>
+      <p class="mt-1 text-sm text-muted-foreground">We use cookies, including from Google, to serve and measure ads and improve your experience. See our <a class="underline underline-offset-4 hover:text-foreground" href="../privacy-policy.html#cookies">Privacy Policy</a>.</p>
+      <div class="mt-4 flex gap-2">
+        <button type="button" class="btn btn-primary btn-sm" @click="accept()">Got it</button>
+        <a href="../privacy-policy.html#your-choices" class="btn btn-outline btn-sm">Manage choices</a>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
