@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="../assets/css/styles.css?v=8fb09590">
 <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script defer src="../assets/js/main.js?v=b411259f"></script>
-<script defer src="../assets/js/tools/qibla.js?v=b75d14fd"></script>
+<script defer src="../assets/js/tools/qibla.js?v=e29fe546"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.14.1/dist/cdn.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Qibla Finder", "url": "https://deenexplained.com/tools/qibla-finder.html", "description": "Find the qibla direction from your city or current location, with a live compass on your phone and the exact bearing and distance to the Ka‘bah in Makkah.", "applicationCategory": "ReferenceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "DeenExplained"}}</script>
@@ -139,7 +139,11 @@
         <p class="text-sm text-muted-foreground">clockwise from true north (<span x-text="point"></span>)</p>
         <p class="mt-3 text-sm">Distance to the Ka‘bah: <strong x-text="distanceText"></strong></p>
         <div class="mt-5">
-          <button type="button" class="btn btn-gold" x-show="compassState === 'off'" @click="startCompass()"><i class="fa-solid fa-mobile-screen"></i> Use my phone’s compass</button>
+          <button type="button" class="btn btn-gold" x-show="compassState === 'off' && hasCompass" @click="startCompass()"><i class="fa-solid fa-mobile-screen"></i> Use my phone’s compass</button>
+          <div x-show="!hasCompass" class="rounded-lg border bg-accent/40 p-3 text-sm leading-relaxed">
+            <p class="font-medium"><i class="fa-solid fa-laptop mr-1 text-gold"></i> On a computer</p>
+            <p class="mt-1 text-muted-foreground">Computers have no compass, so the dial stays fixed with north at the top. Face north, then turn <strong class="text-foreground" x-text="bearingText"></strong> clockwise (towards <span x-text="point"></span>). For a live compass, open this page on your phone.</p>
+          </div>
           <p x-show="compassState === 'waiting'" class="text-sm text-muted-foreground"><i class="fa-solid fa-spinner fa-spin mr-1"></i> Waiting for your compass…</p>
           <p x-show="compassState === 'on' && !aligned" class="text-sm">Turn slowly until the Ka‘bah icon is at the top.</p>
           <p x-show="compassState === 'on' && aligned" class="text-sm font-semibold text-primary"><i class="fa-solid fa-circle-check mr-1"></i> You are facing the qibla.</p>

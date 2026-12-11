@@ -30,6 +30,8 @@
       bearing: null, distance: null, point: '',
       compassState: 'off', // off | waiting | on | unsupported | denied
       aligned: false,
+      // Phones and tablets have a compass; laptops and desktops normally do not.
+      hasCompass: window.matchMedia && matchMedia('(pointer: coarse)').matches && 'DeviceOrientationEvent' in window,
       _target: null, _shown: 0, _raf: 0, _lastBuzz: 0,
 
       get bearingText() { return this.bearing === null ? '' : `${this.bearing.toFixed(1)}°`; },
@@ -53,8 +55,17 @@
         this.loading = true; this.error = '';
         navigator.geolocation.getCurrentPosition(
           (p) => { this.loading = false; this.setPosition(p.coords.latitude, p.coords.longitude, 'Your location'); },
-          () => { this.loading = false; this.error = 'Location permission was denied. Search by city instead.'; },
-          { timeout: 10000, maximumAge: 600000 }
+          (err) => {
+            this.loading = false;
+            if (err && err.code === 1) {
+              this.error = 'Location access is blocked. Allow it in your browser’s site settings (and, on a computer, in your system’s location settings), or search by city instead.';
+            } else if (err && err.code === 3) {
+              this.error = 'Finding your location took too long. This often happens on computers. Search by city instead.';
+            } else {
+              this.error = 'Your location could not be found. On a computer, check that location services are turned on, or search by city instead.';
+            }
+          },
+          { enableHighAccuracy: false, timeout: 20000, maximumAge: 600000 }
         );
       },
       async search() {
@@ -87,7 +98,7 @@
           let h = null;
           if (typeof e.webkitCompassHeading === 'number') h = e.webkitCompassHeading; // iOS
           else if (e.absolute && typeof e.alpha === 'number') h = 360 - e.alpha;      // Android
-          if (h === null) return;
+          if (h === null) { if (e.alpha === null) this.compassState = 'unsupported'; return; } // event with no sensor data
           const screenAngle = (screen.orientation && screen.orientation.angle) || window.orientation || 0;
           this._target = (h + screenAngle + 360) % 360;
           if (this.compassState !== 'on') { this.compassState = 'on'; this.loop(); }
