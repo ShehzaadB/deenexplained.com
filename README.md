@@ -49,6 +49,6 @@ Copy an existing file in `articles/`, then change the title, meta description, c
 Add a card for it in `articles.html` (and optionally on `index.html`), and add its URL to `sitemap.xml`.
 
 ## Before launch
-- Contact email is `pyroluxury@gmail.com` (contact, privacy and terms pages).
+- Contact email is `zaadsbusiness@gmail.com` (contact, privacy and terms pages).
 - Have a qualified person review the religious content.
 - Consider specifying your governing-law jurisdiction in `terms.html` §11.

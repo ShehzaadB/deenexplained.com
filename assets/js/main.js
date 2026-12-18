@@ -225,7 +225,7 @@ function initProgress() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()));
+  document.querySelectorAll('[data-year]').forEach((el) => { const y = new Date().getFullYear(); if (y > Number(el.textContent)) el.textContent = y; });
   initAds();
   initToc();
   initProgress();
